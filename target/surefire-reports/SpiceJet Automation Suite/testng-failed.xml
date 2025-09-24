@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [SpiceJet Automation Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <test thread-count="5" name="SpiceJet Booking Tests(failed)" verbose="0">
+    <classes>
+      <class name="tests.SpiceJetBookingFlowTest">
+        <methods>
+          <include name="testRadioButtonValidation"/>
+          <include name="tearDownSuite"/>
+          <include name="setUpSuite"/>
+          <include name="testCitySelection"/>
+          <include name="testPassengerSelection"/>
+          <include name="testReturnDateFieldValidation"/>
+          <include name="testFlightSearchAndNavigation"/>
+          <include name="tearDown"/>
+          <include name="testFamilyFriendsRadioButton"/>
+          <include name="setUp"/>
+          <include name="testCurrencySelection"/>
+        </methods>
+      </class> <!-- tests.SpiceJetBookingFlowTest -->
+    </classes>
+  </test> <!-- SpiceJet Booking Tests(failed) -->
+</suite> <!-- Failed suite [SpiceJet Automation Suite] -->

@@ -1,0 +1,5 @@
+# Created at 2025-09-24T13:30:46.252
+Boot Manifest-JAR contains absolute paths in classpath 'G:\SpiceJetAppTest\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+

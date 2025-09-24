@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="SpiceJet Automation Suite" verbose="2">
+    <test name="SpiceJet Booking Tests">
+        <classes>
+            <class name="tests.SpiceJetBookingFlowTest">
+                <methods>
+                    <include name="testCitySelection"/>
+                    <include name="testRadioButtonValidation"/>
+                    <include name="testFamilyFriendsRadioButton"/>
+                    <include name="testReturnDateFieldValidation"/>
+                    <include name="testPassengerSelection"/>
+                    <include name="testCurrencySelection"/>
+                    <include name="testFlightSearchAndNavigation"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>

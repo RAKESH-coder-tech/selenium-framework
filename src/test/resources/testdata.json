@@ -1,0 +1,23 @@
+{
+  "cities": {
+    "from": "Delhi",
+    "to": "KO",
+    "toFullName": "Kolkata"
+  },
+  "currency": "AED",
+  "passengers": {
+    "adults": 5,
+    "children": 0,
+    "infants": 0
+  },
+  "radioButtons": [
+    "Family & Friends",
+    "Senior Citizen",
+    "Unaccompanied Minor",
+    "Students",
+    "Armed Forces",
+    "Govt. Employee",
+    "Special Assistance"
+  ],
+  "expectedRadioButtonCount": 7
+}

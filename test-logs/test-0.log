@@ -1,0 +1,238 @@
+Sep 23, 2025 8:37:56 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 140
+Sep 23, 2025 8:37:56 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 140.0.7339.129. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Sep 23, 2025 8:38:00 PM utils.TestListener onTestStart
+INFO: TEST STARTED: validateSpiceJetTitle
+Sep 23, 2025 8:38:46 PM utils.TestListener onTestSuccess
+INFO: TEST PASSED: validateSpiceJetTitle
+Sep 23, 2025 8:38:50 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 140
+Sep 23, 2025 8:38:50 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 140.0.7339.129. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Sep 23, 2025 8:38:51 PM utils.TestListener onTestStart
+INFO: TEST STARTED: testCitySelection
+Sep 23, 2025 8:39:46 PM utils.TestListener onTestFailure
+SEVERE: TEST FAILED: testCitySelection
+Sep 23, 2025 8:39:46 PM utils.TestListener onTestFailure
+SEVERE: FAILURE REASON: Expected condition failed: waiting for element to be clickable: By.xpath: //div[@data-testid='to-testID-origin']//input (tried for 10 second(s) with 500 milliseconds interval)
+Sep 23, 2025 8:39:51 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 140
+Sep 23, 2025 8:39:51 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 140.0.7339.129. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Sep 23, 2025 8:39:53 PM utils.TestListener onTestStart
+INFO: TEST STARTED: testSpecialCategoryRadioButtons
+Sep 23, 2025 8:41:03 PM utils.TestListener onTestFailure
+SEVERE: TEST FAILED: testSpecialCategoryRadioButtons
+Sep 23, 2025 8:41:03 PM utils.TestListener onTestFailure
+SEVERE: FAILURE REASON: Expected at least 7 special category radio buttons, found: 0 expected [true] but found [false]
+Sep 23, 2025 8:41:12 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 140
+Sep 23, 2025 8:41:12 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 140.0.7339.129. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Sep 23, 2025 8:41:13 PM utils.TestListener onTestStart
+INFO: TEST STARTED: testFamilyFriendsRadioButton
+Sep 23, 2025 8:41:15 PM utils.TestListener onTestFailure
+SEVERE: TEST FAILED: testFamilyFriendsRadioButton
+Sep 23, 2025 8:41:15 PM utils.TestListener onTestFailure
+SEVERE: FAILURE REASON: target frame detached
+  (failed to check if window was closed: disconnected: Unable to receive message from renderer)
+  (Session info: chrome=140.0.7339.129)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '16.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [e6a80a7007b1f5ad8aa5be1450128f49, get {url=https://www.spicejet.com}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.129, chrome: {chromedriverVersion: 140.0.7339.185 (eeea00e459e..., userDataDir: C:\Users\RAKESH~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54189}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54189/devtoo..., se:cdpVersion: 140.0.7339.129, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: e6a80a7007b1f5ad8aa5be1450128f49
+Sep 23, 2025 8:41:21 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 140
+Sep 23, 2025 8:41:21 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 140.0.7339.129. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Sep 23, 2025 8:41:21 PM utils.TestListener onTestStart
+INFO: TEST STARTED: testReturnDateFieldDisabled
+Sep 23, 2025 8:42:15 PM utils.TestListener onTestFailure
+SEVERE: TEST FAILED: testReturnDateFieldDisabled
+Sep 23, 2025 8:42:15 PM utils.TestListener onTestFailure
+SEVERE: FAILURE REASON: Return date field should be disabled for One Way trip expected [true] but found [false]
+Sep 23, 2025 8:42:34 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 140
+Sep 23, 2025 8:42:34 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 140.0.7339.129. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Sep 23, 2025 8:42:35 PM utils.TestListener onTestStart
+INFO: TEST STARTED: testPassengerSelection
+Sep 23, 2025 8:43:17 PM utils.TestListener onTestFailure
+SEVERE: TEST FAILED: testPassengerSelection
+Sep 23, 2025 8:43:17 PM utils.TestListener onTestFailure
+SEVERE: FAILURE REASON: no such element: Unable to locate element: {"method":"xpath","selector":"//div[@data-testid='home-page-travellers']"}
+  (Session info: chrome=140.0.7339.129)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '16.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [6eac828f5c6f48b8fa6291b9c58e9048, findElement {using=xpath, value=//div[@data-testid='home-page-travellers']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.129, chrome: {chromedriverVersion: 140.0.7339.185 (eeea00e459e..., userDataDir: C:\Users\RAKESH~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54433}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54433/devtoo..., se:cdpVersion: 140.0.7339.129, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 6eac828f5c6f48b8fa6291b9c58e9048
+Sep 23, 2025 8:43:31 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 140
+Sep 23, 2025 8:43:31 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 140.0.7339.129. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Sep 23, 2025 8:43:31 PM utils.TestListener onTestStart
+INFO: TEST STARTED: testCurrencySelection
+Sep 23, 2025 8:44:49 PM utils.TestListener onTestFailure
+SEVERE: TEST FAILED: testCurrencySelection
+Sep 23, 2025 8:44:49 PM utils.TestListener onTestFailure
+SEVERE: FAILURE REASON: no such element: Unable to locate element: {"method":"xpath","selector":"//div[@data-testid='home-page-currency']"}
+  (Session info: chrome=140.0.7339.129)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '16.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [3504b8306840abc837229362109b06f1, findElement {using=xpath, value=//div[@data-testid='home-page-currency']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.129, chrome: {chromedriverVersion: 140.0.7339.185 (eeea00e459e..., userDataDir: C:\Users\RAKESH~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54702}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54702/devtoo..., se:cdpVersion: 140.0.7339.129, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 3504b8306840abc837229362109b06f1
+Sep 23, 2025 8:44:54 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 140
+Sep 23, 2025 8:44:54 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 140.0.7339.129. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Sep 23, 2025 8:44:54 PM utils.TestListener onTestStart
+INFO: TEST STARTED: testFlightSearchNavigation
+Sep 23, 2025 8:45:40 PM utils.TestListener onTestFailure
+SEVERE: TEST FAILED: testFlightSearchNavigation
+Sep 23, 2025 8:45:40 PM utils.TestListener onTestFailure
+SEVERE: FAILURE REASON: element click intercepted: Element <div class="css-1dbjc4n r-1awozwy r-z2wwpe r-1loqt21 r-18u37iz r-1777fci r-d9fdf6 r-1w50u8q r-ah5dr5 r-1otgn73" data-focusable="true" tabindex="0" data-testid="home-page-flight-cta" style="background-image: linear-gradient(rgb(252, 182, 62), rgb(247, 148, 29)); margin-right: 12px; margin-top: -2px; width: 162px;">...</div> is not clickable at point (489, 530). Other element would receive the click: <div class="css-1dbjc4n r-1awozwy r-1pi2tsx r-1777fci r-13qz1uu">...</div>
+  (Session info: chrome=140.0.7339.129)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '16.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f51ca2d61bddd33fc1a5790c39f41636, clickElement {id=f.1E70226F3782BDC6E4C3BDCA0C4B6698.d.D091472C47CF2F3D9542686CD829D3A0.e.107}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.129, chrome: {chromedriverVersion: 140.0.7339.185 (eeea00e459e..., userDataDir: C:\Users\RAKESH~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55145}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55145/devtoo..., se:cdpVersion: 140.0.7339.129, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (f51ca2d61bddd33fc1a5790c39f41636)] -> xpath: //div[@data-testid='home-page-flight-cta']]
+Session ID: f51ca2d61bddd33fc1a5790c39f41636
+Sep 23, 2025 8:48:15 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 140
+Sep 23, 2025 8:48:15 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 140.0.7339.129. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Sep 23, 2025 8:50:08 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 140
+Sep 23, 2025 8:50:09 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 140.0.7339.129. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Sep 23, 2025 8:53:23 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 140
+Sep 23, 2025 8:53:23 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 140.0.7339.129. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Sep 23, 2025 8:54:41 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 140
+Sep 23, 2025 8:54:41 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 140.0.7339.129. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Sep 23, 2025 8:54:42 PM utils.TestListener onTestStart
+INFO: TEST STARTED: validateSpiceJetTitle
+Sep 23, 2025 8:55:08 PM utils.TestListener onTestSuccess
+INFO: TEST PASSED: validateSpiceJetTitle
+Sep 23, 2025 8:55:10 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 140
+Sep 23, 2025 8:55:10 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 140.0.7339.129. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Sep 23, 2025 8:55:11 PM utils.TestListener onTestStart
+INFO: TEST STARTED: testPageLoad
+Sep 23, 2025 8:55:41 PM utils.TestListener onTestSuccess
+INFO: TEST PASSED: testPageLoad
+Sep 23, 2025 8:55:45 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 140
+Sep 23, 2025 8:55:45 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 140.0.7339.129. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Sep 23, 2025 8:55:45 PM utils.TestListener onTestStart
+INFO: TEST STARTED: testSpecialCategoryRadioButtons
+Sep 23, 2025 8:57:06 PM utils.TestListener onTestFailure
+SEVERE: TEST FAILED: testSpecialCategoryRadioButtons
+Sep 23, 2025 8:57:06 PM utils.TestListener onTestFailure
+SEVERE: FAILURE REASON: Expected at least 7 special category radio buttons, found: 0 expected [true] but found [false]
+Sep 23, 2025 8:57:08 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 140
+Sep 23, 2025 8:57:08 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 140.0.7339.129. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Sep 23, 2025 8:57:08 PM utils.TestListener onTestStart
+INFO: TEST STARTED: testFamilyFriendsRadioButton
+Sep 23, 2025 8:57:45 PM utils.TestListener onTestFailure
+SEVERE: TEST FAILED: testFamilyFriendsRadioButton
+Sep 23, 2025 8:57:45 PM utils.TestListener onTestFailure
+SEVERE: FAILURE REASON: no such element: Unable to locate element: {"method":"xpath","selector":"//div[contains(text(),'Family & Friends')]/preceding-sibling::div//input"}
+  (Session info: chrome=140.0.7339.129)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '16.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [81fb4a91a30779c9209afe24250df95c, findElement {using=xpath, value=//div[contains(text(),'Family & Friends')]/preceding-sibling::div//input}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.129, chrome: {chromedriverVersion: 140.0.7339.185 (eeea00e459e..., userDataDir: C:\Users\RAKESH~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56579}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56579/devtoo..., se:cdpVersion: 140.0.7339.129, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 81fb4a91a30779c9209afe24250df95c
+Sep 23, 2025 8:57:48 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 140
+Sep 23, 2025 8:57:48 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 140.0.7339.129. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Sep 23, 2025 8:57:48 PM utils.TestListener onTestStart
+INFO: TEST STARTED: testReturnDateFieldDisabled
+Sep 23, 2025 8:58:12 PM utils.TestListener onTestFailure
+SEVERE: TEST FAILED: testReturnDateFieldDisabled
+Sep 23, 2025 8:58:12 PM utils.TestListener onTestFailure
+SEVERE: FAILURE REASON: no such element: Unable to locate element: {"method":"xpath","selector":"//div[text()='one way']"}
+  (Session info: chrome=140.0.7339.129)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '16.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [8a26e937a1adc34e71c48dc95df6aeb8, findElement {using=xpath, value=//div[text()='one way']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.129, chrome: {chromedriverVersion: 140.0.7339.185 (eeea00e459e..., userDataDir: C:\Users\RAKESH~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56677}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56677/devtoo..., se:cdpVersion: 140.0.7339.129, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 8a26e937a1adc34e71c48dc95df6aeb8
+Sep 23, 2025 8:58:14 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 140
+Sep 23, 2025 8:58:14 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 140.0.7339.129. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Sep 23, 2025 8:58:15 PM utils.TestListener onTestStart
+INFO: TEST STARTED: testPassengerSelection
+Sep 23, 2025 8:58:39 PM utils.TestListener onTestFailure
+SEVERE: TEST FAILED: testPassengerSelection
+Sep 23, 2025 8:58:39 PM utils.TestListener onTestFailure
+SEVERE: FAILURE REASON: no such element: Unable to locate element: {"method":"xpath","selector":"//div[contains(text(),'Passengers')]"}
+  (Session info: chrome=140.0.7339.129)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '16.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [0ed73254956c5247a4d5081caa1eface, findElement {using=xpath, value=//div[contains(text(),'Passengers')]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.129, chrome: {chromedriverVersion: 140.0.7339.185 (eeea00e459e..., userDataDir: C:\Users\RAKESH~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56756}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56756/devtoo..., se:cdpVersion: 140.0.7339.129, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0ed73254956c5247a4d5081caa1eface
+Sep 23, 2025 8:58:41 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 140
+Sep 23, 2025 8:58:41 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 140.0.7339.129. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Sep 23, 2025 8:58:41 PM utils.TestListener onTestStart
+INFO: TEST STARTED: testCurrencySelection
+Sep 23, 2025 8:59:09 PM utils.TestListener onTestFailure
+SEVERE: TEST FAILED: testCurrencySelection
+Sep 23, 2025 8:59:09 PM utils.TestListener onTestFailure
+SEVERE: FAILURE REASON: element not interactable
+  (Session info: chrome=140.0.7339.129)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '16.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [8b5c81b7ada893f18e558e3e4959ee23, clickElement {id=f.ED47C547E76E44AE3DB6A8D3C8658599.d.5819B46C25DD0AA0177206E2E5E61A5B.e.59}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.129, chrome: {chromedriverVersion: 140.0.7339.185 (eeea00e459e..., userDataDir: C:\Users\RAKESH~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56847}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56847/devtoo..., se:cdpVersion: 140.0.7339.129, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (8b5c81b7ada893f18e558e3e4959ee23)] -> xpath: //div[contains(text(),'Currency')]]
+Session ID: 8b5c81b7ada893f18e558e3e4959ee23
+Sep 23, 2025 8:59:11 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 140
+Sep 23, 2025 8:59:11 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 140.0.7339.129. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Sep 23, 2025 8:59:11 PM utils.TestListener onTestStart
+INFO: TEST STARTED: testFlightSearchNavigation
+Sep 23, 2025 9:00:07 PM utils.TestListener onTestFailure
+SEVERE: TEST FAILED: testFlightSearchNavigation
+Sep 23, 2025 9:00:07 PM utils.TestListener onTestFailure
+SEVERE: FAILURE REASON: no such element: Unable to locate element: {"method":"xpath","selector":"//div[text()='Search Flight']"}
+  (Session info: chrome=140.0.7339.129)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '16.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [1affbb61b906974d788a321132f1af6c, findElement {using=xpath, value=//div[text()='Search Flight']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.129, chrome: {chromedriverVersion: 140.0.7339.185 (eeea00e459e..., userDataDir: C:\Users\RAKESH~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56928}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56928/devtoo..., se:cdpVersion: 140.0.7339.129, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1affbb61b906974d788a321132f1af6c
